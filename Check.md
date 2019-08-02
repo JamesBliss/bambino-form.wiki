@@ -1,5 +1,3 @@
-# Check
-
 This exported component is not expected to be your solution within a project but more an example of how to use the library.
 
 ## Props
