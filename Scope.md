@@ -1,0 +1,11 @@
+The `<Scope />` component is a magical component which allows you to nest fields!
+
+## Props
+
+TODO: Add prop table
+
+## Basic usage
+[![View Scope - basic usage](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/scope-basic-usage-kj2j7?fontsize=14)
+
+## Usage with arrays!
+[![View Scope - usage with arrays](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/scope-usage-with-arrays-9szqw?fontsize=14)
