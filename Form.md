@@ -6,7 +6,14 @@ The `<Form />` component is the most important element of the puzzle, it control
 
 ## Props
 
-TODO: Write prop table
+| Name           | type           | require | default | description                                                              |
+|----------------|----------------|---------|---------|--------------------------------------------------------------------------|
+| initialValues  | object         | false   | {}      | Initial values to populate the form                                      |
+| schema         | any            | false   | null    | Overall yup validation object. ❗️ Will override inline field level schema |
+| children       | any            | true    |         | Any react childrent you would like 😁                                     |
+| onSubmit       | func           | true    |         | Function which returns the data object and a resetForm function          |
+| fieldDebounced | number         | false   | 10      | Debounces the handleFieldValidation function                             |
+| tagName        | string || func | false   | 'form'  | Element / tag the wrapper of the children that are rendered  
 
 ## Basic usage
 
