@@ -1,5 +1,3 @@
-# Form
-
 The `<Form />` component is the most important element of the puzzle, it controls the flow and logic of all that reside within it.
 
 `<Form />` is the place you set a parent schema, initial data set and the submit function.
