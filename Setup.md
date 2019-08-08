@@ -5,7 +5,7 @@ npm install bambino-form
 
 yarn add bambino-form
 ```
-and then importing into a (react)[https://reactjs.org/] component. Either class or function.
+and then importing into a [react](https://reactjs.org/) component. Either class or function.
 
 ```js
 import React from 'react';
