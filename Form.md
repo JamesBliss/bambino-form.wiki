@@ -11,7 +11,7 @@ The `<Form />` component is the most important element of the puzzle, it control
 | children       | any            | true    |         | Any react childrent you would like 😁                                     |
 | onSubmit       | func           | true    |         | Function which returns the data object and a resetForm function          |
 | fieldDebounced | number         | false   | 10      | Debounces the handleFieldValidation function                             |
-| tagName        | string || func | false   | 'form'  | Element / tag the wrapper of the children that are rendered  
+| tagName        | string or func | false   | 'form'  | Element / tag the wrapper of the children that are rendered  
 
 ## Basic usage
 
