@@ -1,5 +1,6 @@
 ## Introduction
 - [Home](https://github.com/JamesBliss/bambino-form/wiki/)
+- [Setup](https://github.com/JamesBliss/bambino-form/wiki/Setup)
 
 ## Core Components
 - [Form](https://github.com/JamesBliss/bambino-form/wiki/Form)
