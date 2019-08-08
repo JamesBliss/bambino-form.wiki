@@ -14,8 +14,6 @@ import React from 'react';
 // but I prefer to do it like this!
 import Form from 'bambino-form/Form';
 
-
-
 const FancyForm = () => {
   return (
     <Form>
