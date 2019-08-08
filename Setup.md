@@ -17,7 +17,7 @@ import Form from 'bambino-form/Form';
 const FancyForm = () => {
   return (
     <Form>
-      {/* You are ready to setup your form! */}
+      {/* You are ready to add input / selects / checkboxes / date pickers / etc to your form! */}
     </Form>
   )
 }
