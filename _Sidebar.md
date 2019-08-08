@@ -3,8 +3,10 @@
 
 ## Core Components
 - [Form](https://github.com/JamesBliss/bambino-form/wiki/Form)
-- [Context](https://github.com/JamesBliss/bambino-form/wiki/Context)
 - [Scope](https://github.com/JamesBliss/bambino-form/wiki/Scope)
+
+## Context
+- [Context](https://github.com/JamesBliss/bambino-form/wiki/Context)
 
 ## Hooks
 - [useDefault](https://github.com/JamesBliss/bambino-form/wiki/useDefault)
