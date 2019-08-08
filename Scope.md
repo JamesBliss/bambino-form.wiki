@@ -4,7 +4,7 @@ The `<Scope />` component is a magical component which allows you to nest fields
 
 | Name     | Type             | Required | Default | Description                                                                           |
 |----------|------------------|----------|---------|---------------------------------------------------------------------------------------|
-| path     | string || number | true     |         | New path of child elements to sit in. Number = ID in an arrya. String = key in object |
+| path     | string or number | true     |         | New path of child elements to sit in. Number = ID in an arrya. String = key in object |
 | children | any              | true     |         | Children to render                                                                    |
 
 ## Basic usage
