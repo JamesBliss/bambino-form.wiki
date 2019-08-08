@@ -10,8 +10,10 @@ and then importing into a (react)[https://reactjs.org/] component. Either class 
 ```js
 import React from 'react';
 // You can import directly or import from the overall package.
-import Form from 'bambino-form/Form';
 // import { Form } from 'bambino-form';
+// but I prefer to do it like this!
+import Form from 'bambino-form/Form';
+
 
 
 const FancyForm = () => {
