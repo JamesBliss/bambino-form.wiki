@@ -1,7 +1,26 @@
+Setup is as simple as including bambino-form as a dependancy:
+
 ```js
 npm install bambino-form
-```
-or
-```js
+
 yarn add bambino-form
 ```
+and then importing into a (react)[https://reactjs.org/] component. Either class or function.
+
+```js
+import React from 'react';
+// You can import directly or import from the overall package.
+import Form from 'bambino-form/Form';
+// import { Form } from 'bambino-form';
+
+
+const FancyForm = () => {
+  return (
+    <Form>
+      {/* You are ready to setup your form! */}
+    </Form>
+  )
+}
+```
+
+Once you have the above you are good to go!
