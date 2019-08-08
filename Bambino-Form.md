@@ -1,5 +1,3 @@
-# Bambino Form
-
 Tired of being locked to passing in a top level schema or empty version of your data structure? Sure you can still do that but you can also build up both your validation schema and data object based on your markup!
 
 ## What makes it special?
