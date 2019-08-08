@@ -12,15 +12,3 @@ It does use some of those fancy new React things...
 ## What it doesn't offer?
 
 It doesn't offer any actual UI components, it does have a `<Input />` `<Select />` + `<Check />` but these really are just to help get forms prototyped and help understand how the library works.
-
-## Dependencies, Just the 6!...
-
-### Peer Dependencies:
-  - react: ">= 16.8"
-  - react-dom: ">= 16.8"
-
-### Dependencies:
-- deepmerge: "^4.0.0"
-- dot-object: "^1.8.1"
-- yup: "^0.27.0"
-- use-debounce: "^2.2.0"
