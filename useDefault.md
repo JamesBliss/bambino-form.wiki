@@ -1,1 +1,33 @@
-Coming soon!
+# useDefault
+
+`useDefault` is a helpful hook which implements the form logic I recommend, this is not for people who want a custom implementation for form elements.
+
+## Base behaviour
+
+- `onChange` the field will run field level validation
+- `onBlur` the field will run field level validation
+- Returns props to be spread onto react/html elements including aria label.
+
+## Props
+| Name       | Type                                                    | Required | Default | Description                                                                  |
+|------------|---------------------------------------------------------|----------|---------|------------------------------------------------------------------------------|
+| name       | string or number                                        | true     |         | name to map into data structure of `<Form />`                                |
+| ref        | function and/or object with current instance of element | true     |         | ref which is required to be put on form element                              |
+| schema     | yup validation object                                   | false    | null    | validation for the field                                                     |
+| value      | any                                                     | false    | null    | useful to set field level default value if no `<Form />` level initialValues |
+| parseValue | function                                                | false    | null    | custom parse function for the value                                          |
+| path       | string or number                                        | false    | 'value' | where the value can be found in the ref                                      |
+
+## Bag
+
+| Name         | Type                                                    | Description                                                   |
+|--------------|---------------------------------------------------------|---------------------------------------------------------------|
+| ref          | function and/or object with current instance of element | ref which is required to be put on form element               |
+| fieldName    | string                                                  | Name of the field                                             |
+| id           | string                                                  | Mapped to fieldName                                           |
+| name         | string                                                  | Mapped to fieldName                                           |
+| 'aria-label' | string                                                  | Mapped to fieldName                                           |
+| defaultValue | any                                                     | Ether defaultValue passed into form or value passed into hook |
+| error        | string                                                  | Error if one exists for the field                             |
+| onChange     | function                                                | Expects event.target                                          |
+| onBlur       | function                                                | Expect event.target  
