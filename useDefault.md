@@ -1,6 +1,6 @@
 # useDefault
 
-`useDefault` is a helpful hook which implements the form logic I recommend, this is not for people who want a custom implementation for form elements.
+`useDefault` is a helpful hook which implements the form field logic I recommend, this is not for people who want a custom implementation for form elements.
 
 ## Base behaviour
 
