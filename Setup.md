@@ -24,3 +24,5 @@ const FancyForm = () => {
 ```
 
 Once you have the above you are good to go!
+
+[![Initial starting point](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/form-basic-usage-n24ty?fontsize=14)
