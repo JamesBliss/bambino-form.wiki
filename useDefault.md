@@ -30,6 +30,61 @@
 | onChange     | function                                                | Expects event.target                                          |
 | onBlur       | function                                                | Expect event.target  
 
+### Simple implementation
 
-### useDefault - How to use
-[![useDefault - How to use](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/bambino-template-2uzb9?fontsize=14)
+```js
+import React from "react";
+
+import useDefault from "bambino-form/useDefault";
+
+export default function Input({ name }) {
+  const ref = React.useRef(null);
+  const { fieldName, defaultValue, error } = useDefault({
+    name,
+    ref
+  });
+
+  return (
+    <>
+      <input
+        ref={ref}
+        id={fieldName}
+        name={fieldName}
+        defaultValue={defaultValue}
+      />
+      {error && <span>{error}</span>}
+    </>
+  );
+}
+```
+
+### Simple implementation with setting initial value implementation
+
+```js
+import React from "react";
+
+import useDefault from "bambino-form/useDefault";
+
+export default function Input({ name }) {
+  const ref = React.useRef(null);
+  const { fieldName, defaultValue, error } = useDefault({
+    name,
+    ref,
+    value: "what ever the hell you want!"
+  });
+
+  return (
+    <>
+      <input
+        ref={ref}
+        id={fieldName}
+        name={fieldName}
+        defaultValue={defaultValue}
+      />
+      {error && <span>{error}</span>}
+    </>
+  );
+}
+```
+
+## [Try it out on codesandbox](https://codesandbox.io/s/bambino-template-2uzb9?fontsize=14)
