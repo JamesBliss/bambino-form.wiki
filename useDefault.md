@@ -27,8 +27,8 @@
 | 'aria-label' | string                                                  | Mapped to fieldName                                           |
 | defaultValue | any                                                     | Ether defaultValue passed into form or value passed into hook |
 | error        | string                                                  | Error if one exists for the field                             |
-| onChange     | function                                                | Expects event.target                                          |
-| onBlur       | function                                                | Expect event.target  
+| onChange     | function                                                | Expects object with target e.g. `{ target: ref }` or event                                         |
+| onBlur       | function                                                | Expects object with target e.g. `{ target: ref }` or event  
 
 ### Simple implementation
 
