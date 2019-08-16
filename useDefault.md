@@ -1,4 +1,4 @@
-`useDefault` is a helpful hook which implements the form field logic I recommend, this is not for people who want a custom implementation for form elements.
+`useDefault` is a helpful hook which implements the form field logic. This gives you access to many props and some props that behave in a way I prefer. See `onChange` and `onBlur` but you can opt in or out for these.
 
 ## Base behaviour
 
