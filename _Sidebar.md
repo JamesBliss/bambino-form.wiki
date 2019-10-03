@@ -10,7 +10,6 @@
 - [Context](https://github.com/JamesBliss/bambino-form/wiki/Context)
 
 ## Hooks
-- [useDefault](https://github.com/JamesBliss/bambino-form/wiki/useDefault)
 - [useField](https://github.com/JamesBliss/bambino-form/wiki/useField)
 
 ## Supporting Components
